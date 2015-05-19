@@ -12,7 +12,7 @@ So, what about the tools?
 ### [x-tag]
 I tried Mozilla's x-tag first, and was impressed. The [API](http://x-tags.org/docs) is simple, I liked that you can declare components in vanilla JS, and I was able to get something working in Chrome quickly. However, I was forced to abandon it after running into untraceable errors in x-tag core when testing in IE9. x-tag also relies on the same polyfills as Polymer, which are a pain to get and update (see below for more details). Survey says:
 
-:-1: **I couldn't get it working in IE9, or any browser other than Chrome, for that matter.**
+:-1: **I couldn't get it working in IE9**—or any browser other than Chrome, for that matter.
 
 ### [Polymer]
 Google's Polymer Project fully embraces [HTML imports], which are a way to encapsulate your component's contents, behavior and appearance in a separate HTML file. It's a neat framework, but it also assumes that you want all of the bells and whistles, including two-way data binding and the [shadow DOM]. In my testing it also appeared to be wholly incompatible with IE9, and thus basically unusable at 18F.
@@ -31,9 +31,9 @@ Next up, I tried out [Andrea Giammarchi's](http://webreflection.blogspot.com/201
 :+1: **Use this! It works great!**
 
 ### [Bosonic]
-A link to [Bosonic] features prominently on [WebComponents.org], and claims support for IE9. Unlike x-tag and Polymer, Bosonic uses a transpiler to convert [HTML imports] into JS and CSS at runtime. Check out the [docs](http://bosonic.github.io/documentation.html) for more info. The [platform](https://github.com/bosonic/bosonic/blob/master/dist/bosonic-platform.js) and [runtime](https://github.com/bosonic/bosonic/blob/master/dist/bosonic-runtime.js) JS files weigh in at about 82K total.
+A link to [Bosonic] features prominently on [WebComponents.org], and claims support for IE9. Unlike x-tag and Polymer, Bosonic simply follows the web component specs and uses a transpiler to convert [HTML imports] into vanilla JS and CSS at runtime. Check out the [docs](http://bosonic.github.io/documentation.html) for more info. The [platform](https://github.com/bosonic/bosonic/blob/master/dist/bosonic-platform.js) and [runtime](https://github.com/bosonic/bosonic/blob/master/dist/bosonic-runtime.js) JS files weigh in at about 82K total.
 
-:question: **I didn't get a chance to try this one**, but it's worth a look if you need [shadow DOM] features (like style encapsulation), because it just follows the web component specs.
+:question: **I didn't get a chance to try this one**, but it's worth a look if you need [HTML imports] and [shadow DOM].
 
 [x-tag]: http://x-tags.org/
 [Polymer]: https://www.polymer-project.org/
