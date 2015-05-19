@@ -2,7 +2,7 @@
 For some background, check out [this article](http://developer.telerik.com/featured/web-components-arent-ready-production-yet/) and [its follow-up](http://developer.telerik.com/featured/web-components-ready-production/) for some background on whether Web Components (or, more specifically, [custom elements]) are ready for production. TL;DR:
 
 1. Custom element [polyfills](https://github.com/WebReflection/document-register-element) (needed for [every browser except Chrome](http://caniuse.com/#search=custom%20elements)) are indeed ready for production.
-2. If you need the [template tag] or [shadow DOM] for style encapsulation, you're [out of luck](http://caniuse.com/#search=shadow%20dom): outside of Chrome, only Firefox supports it, and only with a hidden setting.
+2. If you need the [template tag] (and the so-called [shadow DOM]) for style encapsulation, you're [out of luck](http://caniuse.com/#search=shadow%20dom): outside of Chrome, only Firefox supports it, and only with a hidden setting. The polyfills for shadow DOM are *uuuuugly*.
 3. The JavaScript libraries that expose similar APIs for defining web components are a mixed bag, as you'll see below.
 
 My first stop when sussing out web components was [WebComponents.org], which appears to be a collaboration between Google (makers of [Polymer]), Mozilla (makers of [x-tag]) and other open web technology folks. There's also [CustomElements.io](https://customelements.io/), which serves as a showcase for [custom elements] made primarily with Polymer and x-tag. I also enjoyed poking around the [examples](http://component.kitchen/components) on [component.kitchen], which are all available on GitHub.
