@@ -1,5 +1,5 @@
 ## Initial Impressions
-For some background, check out [this article](http://developer.telerik.com/featured/web-components-arent-ready-production-yet/) and [its follow-up](http://developer.telerik.com/featured/web-components-ready-production/) for some background on whether Web Components (or, more specifically, [custom elements]) are ready for production. TL;DR:
+First, check out [this article](http://developer.telerik.com/featured/web-components-arent-ready-production-yet/) and [its follow-up](http://developer.telerik.com/featured/web-components-ready-production/) for some background on whether Web Components (or, more specifically, [custom elements]) are ready for production. TL;DR:
 
 1. Custom element [polyfills](https://github.com/WebReflection/document-register-element) (needed for [every browser except Chrome](http://caniuse.com/#search=custom%20elements)) are indeed ready for production.
 2. If you need the [template tag] (and the so-called [shadow DOM]) for style encapsulation, you're [out of luck](http://caniuse.com/#search=shadow%20dom): outside of Chrome, only Firefox supports it, and only with a hidden setting. The polyfills for shadow DOM are *uuuuugly*.
