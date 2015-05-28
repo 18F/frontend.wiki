@@ -1,5 +1,3 @@
-# 18F Frontend Style Guild Roadmap
-
 ## Roadmap
 
 Coming soon! Research Sprint 1 was recently completed, and analysis is underway.
