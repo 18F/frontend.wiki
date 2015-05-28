@@ -1,9 +1,9 @@
 **Coming soon! Research Sprint 1 was recently completed, and analysis is underway.**
 
 
-### Original suggestions
+### Original suggestions for guild
 
-These are notes for the record from our first meeting as a guild to brainstorm what we might want to be.
+These are notes for the record from our first meeting as a guild to brainstorm what we might want to be. Of the next steps listed, we chose to focus on initial research first. This was recently completed and analysis will be in this space soon!
 
 - Outcomes document 
 - Hiring guide/tips
