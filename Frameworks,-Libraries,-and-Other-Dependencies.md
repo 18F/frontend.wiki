@@ -28,7 +28,7 @@ Picking the right tool for the job can be tricky. We're working on a list of rec
 ## M**V Frameworks
 
 ### Angular
-AngularJS (commonly referred to as "Angular") is an open-source web application framework maintained by Google and by a community of individual developers and corporations to address many of the challenges encountered in developing single-page applications (from [Wikipedia](http://en.wikipedia.org/wiki/AngularJS)).
+AngularJS (commonly referred to as "Angular") is an open-source web application framework maintained by Google and by a community of individual developers and corporations to address many of the challenges encountered in developing single-page applications ([Wikipedia](http://en.wikipedia.org/wiki/AngularJS)).
 
 ##### When to use:
 - Sites with heavy Front end, Javascript UI interactions (single page apps) such as 
@@ -57,6 +57,32 @@ AngularJS (commonly referred to as "Angular") is an open-source web application 
 - Has been known to implement breaking changes in major version updates.
 - Built with Typescript and Dart, both of which are not ECMA standardized (as opposed to vanilla JS or ES6).
 - Has a steep learning curve and is very opinionated, meaning you learn Angular rather then JavaScript.
+
+
+### Backbone
+Backbone.js is a JavaScript library with a RESTful JSON interface and is based on the model–view–presenter (MVP) application design paradigm([Wikipedia](http://en.wikipedia.org/wiki/Backbone.js)).
+
+##### When to use:
+- A page design that requires dynamic data manipulation on the front end without a server request response, such as a todo app.
+- When a small front end framework is required due to performance constraints.
+- When the long-term dev maintenance team is unfamiliar with any full frameworks, such as Angular.
+- To use as a wrapper and rest data manipulation library around a view-only framework, such as React.
+- When the dev team is familiar enough with Backbone to know how to write maintainable Backbone code.
+
+##### When not to use:
+- When the javascript components don't keep data or manipulate data, in which case Backbone's functionality is too heavy and not specific enough for just view rendering.
+- If there is a strict requirement that the site should work for users that have JavaScript disabled.
+- When another full javascript framework is already in use, such as Angular.
+- When working with a data source that is NOT RESTful. Backbone was built for RESTful services.
+
+##### Pros:
+- Relatively un-opinionated, meaning a lot of freedom in development.
+- Open source, and has an active, large community.
+
+##### Cons:
+- Still requires a lot of boilerplate code (this can be mitigated by pairing with a library like Marionette)
+- Since it has very little structure, unexperienced programs can easily create unmaintainable code with Backbone.
+- Designed primarily for REST data.
 
 
 ## Dependency Management
