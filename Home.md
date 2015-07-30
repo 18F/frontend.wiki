@@ -1,6 +1,6 @@
 # Guild Outcomes and Key Results
 
-These OKRs were created based on interviews with 18F front end devs. The mural.ly with collected insights is [here](http://mrl.li/va0MdJ5K). The process we used to go from the mural to these OKRs is [here](https://docs.google.com/document/d/1hdJtl8ixOspKM52q49tYhl8JoNkfCgT-1vfnHVJEREk/edit).
+These OKRs are based on interviews with 18F front end devs. The mural.ly with collected insights is [here](http://mrl.li/va0MdJ5K). The process we used to go from the mural to these OKRs is [here](https://docs.google.com/document/d/1hdJtl8ixOspKM52q49tYhl8JoNkfCgT-1vfnHVJEREk/edit).
 
 NB: 18F Front End Guild work is currently scoped to people who work in front end code at 18F.
 
