@@ -1,1 +1,1 @@
-(This page is being moved to the repo.)
+See: [the guide](https://pages.18f.gov/frontend/#html).
