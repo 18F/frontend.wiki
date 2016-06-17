@@ -1,1 +1,1 @@
-Current lives on 18f pages: https://pages.18f.gov/frontend/web-components/
+Current lives on 18f pages: https://pages.18f.gov/frontend/#web-components
