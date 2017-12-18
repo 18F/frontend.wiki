@@ -1,1 +1,0 @@
-See: [the guide](https://pages.18f.gov/frontend/#html).
